@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zildjian Freud A. Pino — Software &amp; IoT Developer</title>
+  <meta
+    name="description"
+    content="Zildjian Freud A. Pino — BSIT student in Lapu-Lapu City, Cebu building mobile, full-stack web, and IoT systems including AquaGas and TapFolio."
+  />
+  <meta name="theme-color" content="#0b0b0c" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem('zfp-theme');
+      const theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark">Zildjian Pino</a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#background" class="nav-link">Background</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark and light mode"
+          title="Switch theme"
+        >
+          <span class="theme-label-dark">Light</span>
+          <span class="theme-label-light">Dark</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-mobile" id="mobileNav" aria-label="Mobile Navigation" hidden>
+      <div class="container nav-mobile-inner">
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#background" class="mobile-link">Background</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Intro / Hero -->
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="hero-meta">
+            <span>Lapu-Lapu City, Cebu</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>BSIT · University of Cebu – LM</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span class="availability">Open to Web &amp; Mobile Internships</span>
+          </div>
+
+          <h1 class="hero-name">Zildjian Freud A. Pino</h1>
+
+          <p class="hero-lead">
+            Information Technology student building practical <em>mobile</em>, <em>full-stack web</em>, and
+            <em>IoT</em> software—from PostgreSQL schemas and sensor telemetry to NFC-enabled web applications.
+          </p>
+
+          <div class="hero-links">
+            <a href="mailto:zildjianpino7@gmail.com" class="link-item">
+              <span>zildjianpino7@gmail.com</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/zildjian-freud-pino-23a646361"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="link-item"
+            >
+              <span>LinkedIn</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://github.com/ZildjianFreudPino"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="link-item"
+            >
+              <span>GitHub</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="tel:+639946440156" class="link-item">
+              <span>+63 994 644 0156</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-portrait">
+          <img
+            src="assets/profile.jpg"
+            alt="Zildjian Freud A. Pino"
+            width="176"
+            height="176"
+            loading="eager"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-bar">
+          <h2 class="section-heading">Projects</h2>
+          <span class="section-count">02 Selected</span>
+        </div>
+
+        <div class="project-list">
+          <!-- Project 01: AquaGas -->
+          <article class="project-entry">
+            <div class="project-head">
+              <div class="project-id">
+                <span class="mono-index">01</span>
+                <div>
+                  <h3 class="project-name">AquaGas</h3>
+                  <p class="project-subtitle">AI-IoT Mobile Application for Biogas Plant Monitoring &amp; Safety</p>
+                </div>
+              </div>
+              <div class="project-head-meta">
+                <span class="mono-tag">Capstone Research</span>
+                <span class="mono-tag">Team of 4</span>
+              </div>
+            </div>
+
+            <div class="project-grid">
+              <div class="project-main">
+                <p class="project-desc">
+                  A Flutter mobile application that monitors biogas digesters in real time and supports community
+                  waste-to-biogas conversion using fish market and household organic waste in Lapu-Lapu City.
+                </p>
+
+                <ul class="detail-list">
+                  <li>Built real-time IoT gas monitoring, gas leak detection with safety alerts, waste collection tracking and scheduling, and report generation.</li>
+                  <li>Implemented AI-based waste-to-gas yield prediction and a predictive maintenance forecast driven by a Biodigester Health Index.</li>
+                  <li>Designed distinct Admin (Plant Manager) and Operator (User) workflows, including a digester valve control safety interlock.</li>
+                  <li>Architected the PostgreSQL database covering users, telemetry, alerts, devices, collection schedules, and safety thresholds.</li>
+                </ul>
+
+                <div class="project-footer-actions">
+                  <button
+                    type="button"
+                    class="text-action"
+                    data-modal-open="aquagas"
+                  >
+                    Read technical notes →
+                  </button>
+                </div>
+              </div>
+
+              <dl class="spec-sheet">
+                <div class="spec-row">
+                  <dt>Stack</dt>
+                  <dd>Flutter, Dart, PostgreSQL (Supabase)</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Domain</dt>
+                  <dd>IoT Sensor Telemetry &amp; AI Prediction</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>My Focus</dt>
+                  <dd>Mobile App, Role Workflows, Database Schema</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Context</dt>
+                  <dd>Guided by research adviser · Lapu-Lapu City</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Project 02: TapFolio -->
+          <article class="project-entry">
+            <div class="project-head">
+              <div class="project-id">
+                <span class="mono-index">02</span>
+                <div>
+                  <h3 class="project-name">TapFolio</h3>
+                  <p class="project-subtitle">NFC-Ready Auto Portfolio Generator &amp; Visual Builder</p>
+                </div>
+              </div>
+              <div class="project-head-meta">
+                <span class="mono-tag">Full-Stack Web</span>
+                <a
+                  href="https://github.com/ZildjianFreudPino/NFC"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mono-link"
+                >
+                  github.com/ZildjianFreudPino/NFC ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="project-grid">
+              <div class="project-main">
+                <p class="project-desc">
+                  A mobile-first, full-stack portfolio generator built for NFC business cards. Users can generate
+                  a published site through a 4-step wizard or customize sections in a drag-and-drop editor—both
+                  backed by a single JSON schema.
+                </p>
+
+                <ul class="detail-list">
+                  <li>Built 48 curated styles (16 families × 3 presets), 14 personalization controls, 30 palettes, 20 Google font pairings, and a custom brand-color generator with a WCAG contrast guard.</li>
+                  <li>Developed a 12-block drag-and-drop builder (~46 responsive variants) with undo/redo, 1.5s debounced autosave, device previews, and mobile bottom sheets.</li>
+                  <li>Engineered NFC-ready sharing: SSR <code>/p/[slug]</code> public pages, downloadable PNG/SVG QR codes, <code>?src=nfc</code> link copy, tap-to-call/email/WhatsApp, and 1-tap <code>.vcf</code> vCard save.</li>
+                  <li>Configured Supabase PostgreSQL tables with Row-Level Security (RLS), Google OAuth, view-counter RPC, and Vitest unit tests for presets, WCAG contrast, quiz, and generator logic.</li>
+                </ul>
+
+                <div class="project-footer-actions">
+                  <button
+                    type="button"
+                    class="text-action"
+                    data-modal-open="tapfolio"
+                  >
+                    Read technical notes →
+                  </button>
+                  <a
+                    href="https://github.com/ZildjianFreudPino/NFC"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-action muted"
+                  >
+                    View source on GitHub ↗
+                  </a>
+                </div>
+              </div>
+
+              <dl class="spec-sheet">
+                <div class="spec-row">
+                  <dt>Frontend</dt>
+                  <dd>Next.js 15, React 19, TypeScript, Tailwind CSS</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Editor &amp; State</dt>
+                  <dd>dnd-kit, Zustand, Framer Motion, Vaul, Zod</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Backend</dt>
+                  <dd>Supabase (PostgreSQL, RLS, Auth, Storage)</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Testing</dt>
+                  <dd>Vitest unit tests, TypeScript strict check</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-bar">
+          <h2 class="section-heading">Technical Skills</h2>
+          <span class="section-count">Core Stack</span>
+        </div>
+
+        <dl class="ledger">
+          <div class="ledger-row">
+            <dt>Languages</dt>
+            <dd>Dart, TypeScript, Java, C++, C# (.NET Framework), PHP, SQL</dd>
+          </div>
+          <div class="ledger-row">
+            <dt>Mobile</dt>
+            <dd>Flutter &amp; Dart, .NET MAUI</dd>
+          </div>
+          <div class="ledger-row">
+            <dt>Web</dt>
+            <dd>Next.js 15 (App Router), React, Tailwind CSS, Laravel (basic), HTML, CSS, JavaScript</dd>
+          </div>
+          <div class="ledger-row">
+            <dt>Databases</dt>
+            <dd>PostgreSQL (Supabase, Neon), Schema Design, Row-Level Security (RLS)</dd>
+          </div>
+          <div class="ledger-row">
+            <dt>IoT &amp; Networking</dt>
+            <dd>IoT programming, sensor data monitoring, Cisco routing, switching &amp; wireless fundamentals</dd>
+          </div>
+          <div class="ledger-row">
+            <dt>Tools</dt>
+            <dd>Git, GitHub, Vitest, Microsoft Word, Excel, PowerPoint</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Background: Education, Experience & Certifications -->
+    <section class="section" id="background">
+      <div class="container">
+        <div class="section-bar">
+          <h2 class="section-heading">Education &amp; Experience</h2>
+          <span class="section-count">Timeline</span>
+        </div>
+
+        <div class="ledger">
+          <div class="ledger-row">
+            <div class="ledger-date">2023 – Present</div>
+            <div class="ledger-content">
+              <h3 class="ledger-title">Bachelor of Science in Information Technology</h3>
+              <p class="ledger-org">University of Cebu – Lapu-Lapu and Mandaue · Mandaue City, Cebu</p>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-date">1 Month</div>
+            <div class="ledger-content">
+              <h3 class="ledger-title">On-the-Job Training</h3>
+              <p class="ledger-org">University of Cebu – Lapu-Lapu and Mandaue</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-bar section-bar-sub">
+          <h2 class="section-heading">Certifications</h2>
+          <span class="section-count">04 Verified</span>
+        </div>
+
+        <div class="ledger">
+          <div class="ledger-row">
+            <div class="ledger-date">Jul 2026</div>
+            <div class="ledger-content">
+              <h3 class="ledger-title">TOPCIT (Test of Practical Competency in ICT Talents), Level 2</h3>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-date">Feb 2026</div>
+            <div class="ledger-content">
+              <h3 class="ledger-title">CCNA: Switching, Routing, and Wireless Essentials</h3>
+              <p class="ledger-org">Cisco Networking Academy</p>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-date">Apr 2023</div>
+            <div class="ledger-content">
+              <h3 class="ledger-title">Networking Essentials &amp; Get Connected</h3>
+              <p class="ledger-org">Cisco Networking Academy</p>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-date">Mar 2023</div>
+            <div class="ledger-content">
+              <h3 class="ledger-title">Introduction to Cybersecurity</h3>
+              <p class="ledger-org">Cisco Networking Academy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="section-bar">
+          <h2 class="section-heading">Contact</h2>
+          <span class="section-count">Internship Inquiries</span>
+        </div>
+
+        <p class="contact-note">
+          I'm currently looking for a web or mobile development internship where I can contribute to real
+          codebases and learn from experienced engineers. Feel free to reach out directly.
+        </p>
+
+        <dl class="ledger contact-ledger">
+          <div class="ledger-row">
+            <dt>Email</dt>
+            <dd class="contact-dd">
+              <a href="mailto:zildjianpino7@gmail.com">zildjianpino7@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="zildjianpino7@gmail.com">Copy</button>
+            </dd>
+          </div>
+          <div class="ledger-row">
+            <dt>LinkedIn</dt>
+            <dd class="contact-dd">
+              <a
+                href="https://www.linkedin.com/in/zildjian-freud-pino-23a646361"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                linkedin.com/in/zildjian-freud-pino-23a646361 ↗
+              </a>
+            </dd>
+          </div>
+          <div class="ledger-row">
+            <dt>GitHub</dt>
+            <dd class="contact-dd">
+              <a
+                href="https://github.com/ZildjianFreudPino"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/ZildjianFreudPino ↗
+              </a>
+            </dd>
+          </div>
+          <div class="ledger-row">
+            <dt>Phone</dt>
+            <dd class="contact-dd">
+              <a href="tel:+639946440156">+63 994 644 0156</a>
+              <button type="button" class="copy-btn" data-copy="+63 994 644 0156">Copy</button>
+            </dd>
+          </div>
+          <div class="ledger-row">
+            <dt>Location</dt>
+            <dd>Lapu-Lapu City, Cebu, Philippines</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> Zildjian Freud A. Pino</span>
+      <a href="#top" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Technical Notes Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow" id="modalEyebrow">Technical Notes</span>
+          <h3 class="modal-title" id="modalTitle">Project</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close dialog">
+          Close ✕
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>Copied</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
