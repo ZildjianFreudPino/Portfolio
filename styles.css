@@ -370,68 +370,8 @@ button {
   border-color: var(--border-strong);
 }
 
-.preview-frame {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 235px;
-  padding: 0.9rem;
-  border: none;
-  border-bottom: 1px solid var(--border);
-  background: var(--bg-elevated);
-  overflow: hidden;
-}
-
-.preview-mobile img {
-  height: 100%;
-  width: auto;
-  max-width: 100%;
-  object-fit: contain;
-  border-radius: 10px;
-  border: 1px solid var(--border-strong);
-  transition: transform var(--ease);
-}
-
-.preview-desktop {
-  padding: 0;
-}
-
-.preview-desktop img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  transition: transform var(--ease);
-}
-
-.preview-frame:hover img {
-  transform: scale(1.02);
-}
-
-.preview-hint {
-  position: absolute;
-  right: 0.65rem;
-  bottom: 0.65rem;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  padding: 0.2rem 0.5rem;
-  border-radius: 4px;
-  background: rgba(11, 11, 12, 0.8);
-  color: #f3f3f4;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  opacity: 0;
-  transition: opacity var(--ease);
-}
-
-.preview-frame:hover .preview-hint,
-.preview-frame:focus-visible .preview-hint {
-  opacity: 1;
-}
-
 .project-body {
-  padding: 1.25rem 1.35rem 1.4rem;
+  padding: 1.4rem 1.45rem 1.5rem;
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -598,81 +538,6 @@ button {
 
 .footer-top:hover {
   color: var(--text);
-}
-
-/* Simple Preview Modal */
-.modal-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 200;
-  background: rgba(0, 0, 0, 0.75);
-  backdrop-filter: blur(4px);
-  display: grid;
-  place-items: center;
-  padding: 1.25rem;
-}
-
-.modal-backdrop[hidden] {
-  display: none;
-}
-
-.modal-dialog {
-  width: min(100%, 920px);
-  max-height: 90vh;
-  display: flex;
-  flex-direction: column;
-  background: var(--bg-elevated);
-  border: 1px solid var(--border-strong);
-  border-radius: 8px;
-  overflow: hidden;
-}
-
-.modal-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.95rem 1.25rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.modal-title {
-  font-family: var(--font-serif);
-  font-weight: 500;
-  font-size: 1.15rem;
-  margin: 0;
-}
-
-.modal-close {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--text-muted);
-  background: transparent;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 0.28rem 0.6rem;
-}
-
-.modal-close:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
-}
-
-.modal-body {
-  padding: 1rem;
-  overflow: auto;
-  display: flex;
-  justify-content: center;
-  background: var(--bg);
-}
-
-.modal-body img {
-  display: block;
-  max-width: 100%;
-  max-height: 74vh;
-  width: auto;
-  height: auto;
-  border-radius: 6px;
 }
 
 /* Toast */
