@@ -3,17 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zildjian Freud A. Pino — Mobile, Full-Stack &amp; IoT Developer</title>
+  <title>Zildjian Freud A. Pino — Software &amp; IoT Developer</title>
   <meta
     name="description"
-    content="Portfolio of Zildjian Freud A. Pino — BSIT student in Lapu-Lapu City, Cebu building real-time mobile, full-stack web, and AI-IoT systems including AquaGas and TapFolio."
+    content="Zildjian Freud A. Pino — BSIT student in Lapu-Lapu City, Cebu building mobile, full-stack web, and IoT systems including AquaGas and TapFolio."
   />
-  <meta name="theme-color" content="#0a0a0b" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Zildjian Freud A. Pino — Mobile, Full-Stack &amp; IoT Developer" />
-  <meta property="og:description" content="Creator of AquaGas (AI-IoT Biogas Monitoring Mobile App) and TapFolio (NFC-Ready Auto Portfolio Generator)." />
-  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0b0c" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,16 +29,9 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <!-- Reading Progress Bar -->
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-
-  <!-- Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="wordmark">
-        <span class="wordmark-dot" aria-hidden="true"></span>
-        <span>Zildjian Pino</span>
-      </a>
+      <a href="#top" class="wordmark">Zildjian Pino</a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
         <a href="#projects" class="nav-link">Projects</a>
@@ -53,17 +41,6 @@
       </nav>
 
       <div class="header-controls">
-        <button
-          type="button"
-          class="cmd-trigger"
-          id="cmdTrigger"
-          aria-label="Open command menu (Ctrl+K)"
-          title="Quick navigation (Ctrl+K)"
-        >
-          <span>Search</span>
-          <kbd id="cmdKbd">Ctrl K</kbd>
-        </button>
-
         <button
           type="button"
           class="theme-toggle"
@@ -94,37 +71,32 @@
         <a href="#skills" class="mobile-link">Skills</a>
         <a href="#background" class="mobile-link">Background</a>
         <a href="#contact" class="mobile-link">Contact</a>
-        <button type="button" class="mobile-link mobile-cmd-btn" id="mobileCmdBtn">Quick Jump / Actions…</button>
       </div>
     </nav>
   </header>
 
   <main id="main-content">
-    <!-- Hero -->
+    <!-- Intro / Hero -->
     <section class="hero">
       <div class="container hero-layout">
         <div class="hero-copy">
           <div class="hero-meta">
             <span>Lapu-Lapu City, Cebu</span>
             <span class="sep" aria-hidden="true">/</span>
-            <span id="localClock" title="Current local time in Cebu (UTC+8)">PHT</span>
+            <span>BSIT · University of Cebu – LM</span>
             <span class="sep" aria-hidden="true">/</span>
-            <span class="availability">
-              <span class="avail-dot" aria-hidden="true"></span>
-              Open to Web &amp; Mobile Internships
-            </span>
+            <span class="availability">Open to Web &amp; Mobile Internships</span>
           </div>
 
           <h1 class="hero-name">Zildjian Freud A. Pino</h1>
 
           <p class="hero-lead">
-            BSIT student at University of Cebu – LM building production-minded <em>mobile</em>,
-            <em>full-stack web</em>, and <em>AI-IoT</em> systems—from PostgreSQL schemas and live
-            hardware telemetry to NFC-enabled web applications.
+            Information Technology student building practical <em>mobile</em>, <em>full-stack web</em>, and
+            <em>IoT</em> software—from PostgreSQL schemas and sensor telemetry to NFC-enabled web applications.
           </p>
 
           <div class="hero-links">
-            <a href="mailto:zildjianpino7@gmail.com" class="link-item primary-link">
+            <a href="mailto:zildjianpino7@gmail.com" class="link-item">
               <span>zildjianpino7@gmail.com</span>
               <span class="arrow" aria-hidden="true">↗</span>
             </a>
@@ -146,13 +118,10 @@
               <span>GitHub</span>
               <span class="arrow" aria-hidden="true">↗</span>
             </a>
-            <button
-              type="button"
-              class="link-item link-btn"
-              data-copy="zildjianpino7@gmail.com"
-            >
-              <span>Copy email</span>
-            </button>
+            <a href="tel:+639946440156" class="link-item">
+              <span>+63 994 644 0156</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
 
@@ -160,40 +129,43 @@
           <img
             src="assets/profile.jpg"
             alt="Zildjian Freud A. Pino"
-            width="184"
-            height="184"
+            width="176"
+            height="176"
             loading="eager"
           />
-          <figcaption class="portrait-caption">BSIT · 2023–Present</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- Projects -->
+    <!-- Projects (Compact: Short Description + Tech Stack + Dashboard Preview) -->
     <section class="section" id="projects">
       <div class="container">
         <div class="section-bar">
-          <div>
-            <h2 class="section-heading">Selected Projects</h2>
-            <p class="section-hint">Click any screen to inspect full-resolution captures, or switch tabs to explore features.</p>
-          </div>
-          <span class="section-count">02 Systems</span>
+          <h2 class="section-heading">Projects</h2>
+          <span class="section-count">02 Selected</span>
         </div>
 
-        <div class="project-list">
-          <!-- ==================== PROJECT 01: AQUAGAS ==================== -->
-          <article class="project-entry reveal" id="project-aquagas">
-            <div class="project-head">
-              <div class="project-id">
-                <span class="mono-index">01</span>
-                <div>
-                  <h3 class="project-name">AquaGas</h3>
-                  <p class="project-subtitle">AI-IoT Mobile Application for Biogas Plant Monitoring &amp; Safety</p>
-                </div>
-              </div>
-              <div class="project-head-meta">
-                <span class="mono-tag">Capstone Research</span>
-                <span class="mono-tag">Flutter · PostgreSQL · IoT</span>
+        <div class="projects-grid">
+          <!-- Project 01: AquaGas -->
+          <article class="project-card">
+            <button
+              type="button"
+              class="preview-frame preview-mobile"
+              data-preview-src="assets/projects/aquagas/admin-console.png"
+              data-preview-title="AquaGas — Dashboard Preview"
+              aria-label="Enlarge AquaGas dashboard preview"
+            >
+              <img
+                src="assets/projects/aquagas/admin-console.png"
+                alt="AquaGas mobile dashboard showing gas purity, tank pressure, estimated gas output, and safety alerts"
+                loading="lazy"
+              />
+              <span class="preview-hint">Click to zoom ⤢</span>
+            </button>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="mono-index">01 · Capstone Research</span>
                 <a
                   href="https://github.com/ZildjianFreudPino/aquagas-ai-iot"
                   target="_blank"
@@ -203,235 +175,44 @@
                   GitHub ↗
                 </a>
               </div>
-            </div>
 
-            <!-- Interactive Mobile Showcase Stage -->
-            <div class="showcase-stage showcase-mobile" data-gallery="aquagas">
-              <div class="stage-header">
-                <div class="stage-meta">
-                  <span class="stage-badge">Android / Flutter App</span>
-                  <span class="stage-counter" data-counter>01 / 05</span>
-                </div>
-                <div class="stage-controls">
-                  <button type="button" class="stage-nav-btn" data-prev aria-label="Previous AquaGas screenshot">←</button>
-                  <button type="button" class="stage-nav-btn" data-next aria-label="Next AquaGas screenshot">→</button>
-                  <button type="button" class="stage-expand-btn" data-expand aria-label="Open full-size screenshot">
-                    Expand ⤢
-                  </button>
-                </div>
+              <h3 class="project-name">AquaGas</h3>
+              <p class="project-desc">
+                AI-IoT Flutter mobile app for real-time biogas digester monitoring, leak alerts, valve safety
+                interlocks, and waste-to-gas yield prediction in Lapu-Lapu City.
+              </p>
+
+              <div class="stack-row" aria-label="AquaGas tech stack">
+                <span>Flutter</span>
+                <span>Dart</span>
+                <span>PostgreSQL</span>
+                <span>Supabase</span>
+                <span>ESP32 IoT</span>
+                <span>AI Prediction</span>
               </div>
-
-              <div class="mobile-stage-grid">
-                <!-- Featured Phone Frame -->
-                <div class="phone-stage-left">
-                  <button
-                    type="button"
-                    class="phone-frame"
-                    data-expand
-                    aria-label="Inspect AquaGas screenshot in lightbox"
-                  >
-                    <div class="phone-notch" aria-hidden="true"></div>
-                    <img
-                      src="assets/projects/aquagas/live-gauges.png"
-                      alt="AquaGas Home Monitor showing real-time methane gas purity, tank gas pressure, temperature, and active co-digestion batches"
-                      class="stage-img"
-                      data-active-img
-                    />
-                  </button>
-                </div>
-
-                <!-- Interactive Screen Selector & Filmstrip -->
-                <div class="mobile-stage-right">
-                  <div class="active-caption-box">
-                    <span class="caption-kicker" data-caption-role>Operator View</span>
-                    <h4 class="caption-title" data-caption-title>Live IoT Telemetry &amp; Gauges</h4>
-                    <p class="caption-desc" data-caption-desc>
-                      Streams real-time methane purity (% CH₄), tank pressure (kPa), digester temperature (°C),
-                      active co-digestion tank batches, and 1-tap emergency valve shutoff.
-                    </p>
-                  </div>
-
-                  <div class="thumb-list" role="tablist" aria-label="AquaGas application screens">
-                    <button
-                      type="button"
-                      class="thumb-item is-active"
-                      role="tab"
-                      aria-selected="true"
-                      data-slide="0"
-                      data-src="assets/projects/aquagas/live-gauges.png"
-                      data-role="Operator View"
-                      data-title="Live IoT Telemetry &amp; Gauges"
-                      data-desc="Streams real-time methane purity (% CH₄), tank pressure (kPa), digester temperature (°C), active co-digestion tank batches, and 1-tap emergency valve shutoff."
-                    >
-                      <img src="assets/projects/aquagas/live-gauges.png" alt="" loading="lazy" />
-                      <span class="thumb-label">Live Gauges</span>
-                    </button>
-
-                    <button
-                      type="button"
-                      class="thumb-item"
-                      role="tab"
-                      aria-selected="false"
-                      data-slide="1"
-                      data-src="assets/projects/aquagas/admin-console.png"
-                      data-role="Admin Console"
-                      data-title="Plant Manager Fleet Overview"
-                      data-desc="Centralized operations view displaying critical overpressure siren alerts, community gas purity/pressure metrics, tank solid load (74%), and quick actions."
-                    >
-                      <img src="assets/projects/aquagas/admin-console.png" alt="" loading="lazy" />
-                      <span class="thumb-label">Admin Console</span>
-                    </button>
-
-                    <button
-                      type="button"
-                      class="thumb-item"
-                      role="tab"
-                      aria-selected="false"
-                      data-slide="2"
-                      data-src="assets/projects/aquagas/smart-ai.png"
-                      data-role="AI Subsystem"
-                      data-title="Smart AI Gas Yield Estimator"
-                      data-desc="Connected AI prediction server forecasting cooking gas output and retention days, with explainable model factor weights led by Organic Loading Rate (88.5%)."
-                    >
-                      <img src="assets/projects/aquagas/smart-ai.png" alt="" loading="lazy" />
-                      <span class="thumb-label">Smart AI</span>
-                    </button>
-
-                    <button
-                      type="button"
-                      class="thumb-item"
-                      role="tab"
-                      aria-selected="false"
-                      data-slide="3"
-                      data-src="assets/projects/aquagas/safety-valve.png"
-                      data-role="Safety Interlock"
-                      data-title="Digester Safety Mode &amp; Valve Control"
-                      data-desc="Hardware safety interlock supporting Maintenance Mode, Locked Mode, and justification-logged manual valve commands to prevent hazardous feeding or overpressure."
-                    >
-                      <img src="assets/projects/aquagas/safety-valve.png" alt="" loading="lazy" />
-                      <span class="thumb-label">Safety Valve</span>
-                    </button>
-
-                    <button
-                      type="button"
-                      class="thumb-item"
-                      role="tab"
-                      aria-selected="false"
-                      data-slide="4"
-                      data-src="assets/projects/aquagas/reports.png"
-                      data-role="Analytics &amp; Reporting"
-                      data-title="Gas Production Report Builder"
-                      data-desc="Exportable CSV and PDF production summaries over custom date ranges alongside recurring hazard diagnostics for high-alert digester units."
-                    >
-                      <img src="assets/projects/aquagas/reports.png" alt="" loading="lazy" />
-                      <span class="thumb-label">Reports</span>
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Interactive Engineering Tabs + Spec Sheet -->
-            <div class="project-grid">
-              <div class="project-main">
-                <div class="detail-tabs" role="tablist" aria-label="AquaGas engineering details">
-                  <button type="button" class="detail-tab is-active" role="tab" aria-selected="true" data-tab-group="aquagas" data-tab="overview">
-                    Overview
-                  </button>
-                  <button type="button" class="detail-tab" role="tab" aria-selected="false" data-tab-group="aquagas" data-tab="architecture">
-                    Architecture &amp; IoT
-                  </button>
-                  <button type="button" class="detail-tab" role="tab" aria-selected="false" data-tab-group="aquagas" data-tab="database">
-                    Database Schema
-                  </button>
-                </div>
-
-                <div class="tab-panel" data-panel-group="aquagas" data-panel="overview">
-                  <p class="project-desc">
-                    Built by a 4-person capstone research team to support community waste-to-biogas conversion
-                    using fish market and household organic waste in Barangay Poblacion, Lapu-Lapu City.
-                  </p>
-                  <ul class="detail-list">
-                    <li>Real-time IoT sensor monitoring for methane purity, tank pressure, and digester temperature.</li>
-                    <li>AI-based waste-to-gas yield prediction and predictive maintenance via a Biodigester Health Index.</li>
-                    <li>Separate Admin (Plant Manager) and Operator workflows with safety sirens, leak alerts, and valve interlocks.</li>
-                    <li>Waste collection route scheduling, batch digestion tracking, and exportable CSV/PDF reports.</li>
-                  </ul>
-                </div>
-
-                <div class="tab-panel" data-panel-group="aquagas" data-panel="architecture" hidden>
-                  <p class="project-desc">
-                    End-to-end telemetry pipeline connecting ESP32 digester hardware, a Python AI prediction server,
-                    Supabase PostgreSQL, and the Flutter mobile client.
-                  </p>
-                  <ul class="detail-list">
-                    <li><strong>Client Layer:</strong> Flutter &amp; Dart with role-gated Admin Console and Operator Home Monitor, OTP email auth, and local emergency alarm service.</li>
-                    <li><strong>Hardware Interlock:</strong> Maintenance &amp; Locked safety modes block feeding actions and require logged justifications for remote valve overrides.</li>
-                    <li><strong>AI Forecasting:</strong> Evaluates Organic Loading Rate (OLR), tank temperature, C/N ratio, solid content, and retention days to forecast biogas output.</li>
-                  </ul>
-                </div>
-
-                <div class="tab-panel" data-panel-group="aquagas" data-panel="database" hidden>
-                  <p class="project-desc">
-                    Designed the normalized PostgreSQL (Supabase) schema to keep telemetry ingestion fast and
-                    safety audits traceable.
-                  </p>
-                  <ul class="detail-list">
-                    <li>Core entities: <code>users</code>, <code>devices</code>, <code>telemetry</code>, <code>alerts</code>, <code>collection_schedules</code>, and <code>safety_thresholds</code>.</li>
-                    <li>Tracks per-unit calibration limits, repeated hazard counts, valve command audit trails, and stacked co-digestion waste batches.</li>
-                    <li>Backed by 115 documented test cases covering telemetry edge states, interlock locks, and role permissions.</li>
-                  </ul>
-                </div>
-
-                <div class="project-footer-actions">
-                  <a
-                    href="https://github.com/ZildjianFreudPino/aquagas-ai-iot"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-action"
-                  >
-                    View source on GitHub ↗
-                  </a>
-                  <button type="button" class="text-action muted" data-open-lightbox="aquagas">
-                    Browse all 5 screens ⤢
-                  </button>
-                </div>
-              </div>
-
-              <dl class="spec-sheet">
-                <div class="spec-row">
-                  <dt>Stack</dt>
-                  <dd>Flutter, Dart, PostgreSQL (Supabase), Python AI</dd>
-                </div>
-                <div class="spec-row">
-                  <dt>Hardware</dt>
-                  <dd>ESP32 IoT sensors, solenoid valve interlock</dd>
-                </div>
-                <div class="spec-row">
-                  <dt>Role</dt>
-                  <dd>Mobile App, Role Workflows, Database Design (Team of 4)</dd>
-                </div>
-                <div class="spec-row">
-                  <dt>Location</dt>
-                  <dd>Brgy. Poblacion Pilot · Lapu-Lapu City, Cebu</dd>
-                </div>
-              </dl>
             </div>
           </article>
 
-          <!-- ==================== PROJECT 02: TAPFOLIO ==================== -->
-          <article class="project-entry reveal" id="project-tapfolio">
-            <div class="project-head">
-              <div class="project-id">
-                <span class="mono-index">02</span>
-                <div>
-                  <h3 class="project-name">TapFolio</h3>
-                  <p class="project-subtitle">NFC-Ready Auto Portfolio Generator &amp; Visual Builder</p>
-                </div>
-              </div>
-              <div class="project-head-meta">
-                <span class="mono-tag">Full-Stack Web</span>
-                <span class="mono-tag">Next.js 15 · TypeScript · Supabase</span>
+          <!-- Project 02: TapFolio -->
+          <article class="project-card">
+            <button
+              type="button"
+              class="preview-frame preview-desktop"
+              data-preview-src="assets/projects/tapfolio/builder.jpg"
+              data-preview-title="TapFolio — Visual Builder Preview"
+              aria-label="Enlarge TapFolio dashboard preview"
+            >
+              <img
+                src="assets/projects/tapfolio/builder.jpg"
+                alt="TapFolio drag-and-drop visual portfolio builder and live preview"
+                loading="lazy"
+              />
+              <span class="preview-hint">Click to zoom ⤢</span>
+            </button>
+
+            <div class="project-body">
+              <div class="project-top">
+                <span class="mono-index">02 · Full-Stack Web</span>
                 <a
                   href="https://github.com/ZildjianFreudPino/NFC"
                   target="_blank"
@@ -441,306 +222,59 @@
                   GitHub ↗
                 </a>
               </div>
-            </div>
 
-            <!-- Interactive Desktop Browser Showcase Stage -->
-            <div class="showcase-stage showcase-desktop" data-gallery="tapfolio">
-              <div class="stage-header">
-                <div class="stage-meta">
-                  <span class="stage-badge">Next.js 15 Web App</span>
-                  <span class="stage-url" data-stage-url>tapfolio.app/</span>
-                  <span class="stage-counter" data-counter>01 / 05</span>
-                </div>
-                <div class="stage-controls">
-                  <button type="button" class="stage-nav-btn" data-prev aria-label="Previous TapFolio screenshot">←</button>
-                  <button type="button" class="stage-nav-btn" data-next aria-label="Next TapFolio screenshot">→</button>
-                  <button type="button" class="stage-expand-btn" data-expand aria-label="Open full-size screenshot">
-                    Expand ⤢
-                  </button>
-                </div>
+              <h3 class="project-name">TapFolio</h3>
+              <p class="project-desc">
+                NFC-ready portfolio generator with a 4-step Auto Design Wizard, 48 curated styles, drag-and-drop
+                block builder, QR export, and 1-tap vCard sharing.
+              </p>
+
+              <div class="stack-row" aria-label="TapFolio tech stack">
+                <span>Next.js 15</span>
+                <span>TypeScript</span>
+                <span>Tailwind CSS</span>
+                <span>Supabase</span>
+                <span>dnd-kit</span>
+                <span>Zustand</span>
               </div>
-
-              <button
-                type="button"
-                class="browser-frame"
-                data-expand
-                aria-label="Inspect TapFolio screenshot in lightbox"
-              >
-                <img
-                  src="assets/projects/tapfolio/landing.jpg"
-                  alt="TapFolio landing page with 6 live theme previews including Aurora, Noir Gold, Mono, Candy, Terminal, and Neo-Brutal"
-                  class="stage-img"
-                  data-active-img
-                />
-              </button>
-
-              <div class="desktop-stage-bottom">
-                <div class="active-caption-inline">
-                  <div>
-                    <span class="caption-kicker" data-caption-role>Overview</span>
-                    <h4 class="caption-title" data-caption-title>Landing &amp; Live 6-Theme Showcase</h4>
-                  </div>
-                  <p class="caption-desc" data-caption-desc>
-                    Introduces the dual creation workflow (Auto Design Wizard + Drag-and-Drop Builder) alongside live miniature cards rendered from real theme tokens.
-                  </p>
-                </div>
-
-                <div class="thumb-strip" role="tablist" aria-label="TapFolio application screens">
-                  <button
-                    type="button"
-                    class="thumb-pill is-active"
-                    role="tab"
-                    aria-selected="true"
-                    data-slide="0"
-                    data-src="assets/projects/tapfolio/landing.jpg"
-                    data-url="tapfolio.app/"
-                    data-role="Overview"
-                    data-title="Landing &amp; Live 6-Theme Showcase"
-                    data-desc="Introduces the dual creation workflow (Auto Design Wizard + Drag-and-Drop Builder) alongside live miniature cards rendered from real theme tokens."
-                  >
-                    <img src="assets/projects/tapfolio/landing.jpg" alt="" loading="lazy" />
-                    <span>01 · Landing</span>
-                  </button>
-
-                  <button
-                    type="button"
-                    class="thumb-pill"
-                    role="tab"
-                    aria-selected="false"
-                    data-slide="1"
-                    data-src="assets/projects/tapfolio/style-gallery.jpg"
-                    data-url="tapfolio.app/dashboard/new/wizard"
-                    data-role="Design System"
-                    data-title="48-Style Gallery &amp; Style Quiz"
-                    data-desc="Searchable catalog of 48 curated presets across 16 style families with role-based recommendations, light/dark filters, favorites, and live user-name previews."
-                  >
-                    <img src="assets/projects/tapfolio/style-gallery.jpg" alt="" loading="lazy" />
-                    <span>02 · 48 Styles</span>
-                  </button>
-
-                  <button
-                    type="button"
-                    class="thumb-pill"
-                    role="tab"
-                    aria-selected="false"
-                    data-slide="2"
-                    data-src="assets/projects/tapfolio/wizard-finetune.jpg"
-                    data-url="tapfolio.app/dashboard/new/wizard"
-                    data-role="Personalization"
-                    data-title="14-Knob Studio &amp; WCAG Contrast Guard"
-                    data-desc="Fine-tune 30 palettes, custom brand-color auto-palettes with automated WCAG contrast protection, 20 font pairings, shapes, and Surprise Me knob locks."
-                  >
-                    <img src="assets/projects/tapfolio/wizard-finetune.jpg" alt="" loading="lazy" />
-                    <span>03 · 14 Knobs</span>
-                  </button>
-
-                  <button
-                    type="button"
-                    class="thumb-pill"
-                    role="tab"
-                    aria-selected="false"
-                    data-slide="3"
-                    data-src="assets/projects/tapfolio/builder.jpg"
-                    data-url="tapfolio.app/dashboard/pf_ab46/edit"
-                    data-role="Visual Editor"
-                    data-title="3-Panel Drag &amp; Drop Builder"
-                    data-desc="Full visual editor powered by dnd-kit and Zustand with 12 block types (~46 variants), desktop/tablet/mobile switcher, undo/redo, and 1.5s debounced autosave."
-                  >
-                    <img src="assets/projects/tapfolio/builder.jpg" alt="" loading="lazy" />
-                    <span>04 · Builder</span>
-                  </button>
-
-                  <button
-                    type="button"
-                    class="thumb-pill"
-                    role="tab"
-                    aria-selected="false"
-                    data-slide="4"
-                    data-src="assets/projects/tapfolio/live-preview.jpg"
-                    data-url="tapfolio.app/p/demo?src=nfc"
-                    data-role="NFC Publishing"
-                    data-title="Published SSR Portfolio &amp; NFC Card"
-                    data-desc="Fast server-rendered /p/[slug] page ready for NFC tap cards, downloadable PNG/SVG QR codes, direct call/email/WhatsApp links, and 1-tap .vcf vCard saving."
-                  >
-                    <img src="assets/projects/tapfolio/live-preview.jpg" alt="" loading="lazy" />
-                    <span>05 · Preview</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <!-- Interactive Engineering Tabs + Spec Sheet -->
-            <div class="project-grid">
-              <div class="project-main">
-                <div class="detail-tabs" role="tablist" aria-label="TapFolio engineering details">
-                  <button type="button" class="detail-tab is-active" role="tab" aria-selected="true" data-tab-group="tapfolio" data-tab="overview">
-                    Overview
-                  </button>
-                  <button type="button" class="detail-tab" role="tab" aria-selected="false" data-tab-group="tapfolio" data-tab="engine">
-                    Theme &amp; Builder Engine
-                  </button>
-                  <button type="button" class="detail-tab" role="tab" aria-selected="false" data-tab-group="tapfolio" data-tab="backend">
-                    NFC &amp; Supabase
-                  </button>
-                </div>
-
-                <div class="tab-panel" data-panel-group="tapfolio" data-panel="overview">
-                  <p class="project-desc">
-                    A mobile-first, full-stack portfolio builder engineered for NFC business cards. Users can
-                    auto-generate a tailored portfolio in 4 steps or customize every section in a drag-and-drop
-                    editor—both operating on a single unified JSON schema.
-                  </p>
-                  <ul class="detail-list">
-                    <li>48 curated styles (16 families × 3 presets), Style Quiz, side-by-side compare, and 14 live personalization knobs.</li>
-                    <li>12 block types (~46 responsive variants) with undo/redo, 1.5s debounced autosave, and touch-friendly mobile bottom sheets (<code>vaul</code>).</li>
-                    <li>Full CRUD: create, duplicate, rename, preview drafts, publish/unpublish, and track public views.</li>
-                  </ul>
-                </div>
-
-                <div class="tab-panel" data-panel-group="tapfolio" data-panel="engine" hidden>
-                  <p class="project-desc">
-                    Built with strict Zod validation and deterministic layout generation so any auto-generated
-                    site opens seamlessly inside the manual editor.
-                  </p>
-                  <ul class="detail-list">
-                    <li><strong>WCAG Contrast Guard:</strong> Custom brand-color palette generator automatically enforces accessible text/surface contrast ratios.</li>
-                    <li><strong>Visual Editor:</strong> <code>dnd-kit</code> sortable blocks, <code>Zustand</code> undo/redo state history, and <code>Framer Motion</code> transitions.</li>
-                    <li><strong>Verified Logic:</strong> Vitest unit test suite covering all 48 presets, contrast guard math, quiz scoring, and generator outputs.</li>
-                  </ul>
-                </div>
-
-                <div class="tab-panel" data-panel-group="tapfolio" data-panel="backend" hidden>
-                  <p class="project-desc">
-                    Server-rendered public profiles designed for instant tap-to-open load times on mobile NFC cards.
-                  </p>
-                  <ul class="detail-list">
-                    <li><strong>NFC &amp; Contact Sharing:</strong> Custom <code>/p/[slug]</code> SSR route, downloadable QR codes (PNG &amp; SVG), <code>?src=nfc</code> links, and 1-tap <code>.vcf</code> vCard download.</li>
-                    <li><strong>Supabase Backend:</strong> PostgreSQL tables (<code>profiles</code>, <code>portfolios</code>, <code>portfolio_assets</code>, <code>user_themes</code>, <code>favorite_presets</code>) with Row-Level Security (RLS) and <code>increment_portfolio_views</code> RPC.</li>
-                    <li><strong>Local-First Dev Mode:</strong> Seamless fallback to local JSON storage when running without cloud keys.</li>
-                  </ul>
-                </div>
-
-                <div class="project-footer-actions">
-                  <a
-                    href="https://github.com/ZildjianFreudPino/NFC"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-action"
-                  >
-                    View source on GitHub ↗
-                  </a>
-                  <button type="button" class="text-action muted" data-open-lightbox="tapfolio">
-                    Browse all 5 screens ⤢
-                  </button>
-                </div>
-              </div>
-
-              <dl class="spec-sheet">
-                <div class="spec-row">
-                  <dt>Frontend</dt>
-                  <dd>Next.js 15, React 19, TypeScript, Tailwind CSS</dd>
-                </div>
-                <div class="spec-row">
-                  <dt>Editor &amp; State</dt>
-                  <dd>dnd-kit, Zustand, Framer Motion, Vaul, Zod</dd>
-                </div>
-                <div class="spec-row">
-                  <dt>Backend</dt>
-                  <dd>Supabase (PostgreSQL, RLS, Auth, Storage)</dd>
-                </div>
-                <div class="spec-row">
-                  <dt>Quality</dt>
-                  <dd>Vitest unit tests, WCAG contrast guard</dd>
-                </div>
-              </dl>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Technical Skills -->
+    <!-- Skills -->
     <section class="section" id="skills">
       <div class="container">
         <div class="section-bar">
-          <div>
-            <h2 class="section-heading">Technical Skills</h2>
-            <p class="section-hint">Filter by area or select a technology to see where it's applied.</p>
-          </div>
-          <div class="filter-bar" role="tablist" aria-label="Filter skills by category">
-            <button type="button" class="filter-btn is-active" data-skill-filter="all">All</button>
-            <button type="button" class="filter-btn" data-skill-filter="mobile">Mobile &amp; IoT</button>
-            <button type="button" class="filter-btn" data-skill-filter="web">Web</button>
-            <button type="button" class="filter-btn" data-skill-filter="data">Databases</button>
-            <button type="button" class="filter-btn" data-skill-filter="lang">Languages</button>
-          </div>
+          <h2 class="section-heading">Technical Skills</h2>
+          <span class="section-count">Core Stack</span>
         </div>
 
-        <div class="skill-context-bar" id="skillContextBar" hidden>
-          <span id="skillContextText"></span>
-          <a href="#projects" id="skillContextLink" class="text-action">Jump to project ↓</a>
-        </div>
-
-        <dl class="ledger" id="skillsLedger">
-          <div class="ledger-row" data-skill-cat="lang">
+        <dl class="ledger">
+          <div class="ledger-row">
             <dt>Languages</dt>
-            <dd class="skill-tags">
-              <button type="button" class="skill-chip" data-used-in="AquaGas" data-target="#project-aquagas">Dart</button>
-              <button type="button" class="skill-chip" data-used-in="TapFolio" data-target="#project-tapfolio">TypeScript</button>
-              <button type="button" class="skill-chip" data-used-in="AquaGas &amp; TapFolio" data-target="#projects">SQL</button>
-              <span class="skill-chip static">Java</span>
-              <span class="skill-chip static">C++</span>
-              <span class="skill-chip static">C# (.NET Framework)</span>
-              <span class="skill-chip static">PHP</span>
-            </dd>
+            <dd>Dart, TypeScript, Java, C++, C# (.NET Framework), PHP, SQL</dd>
           </div>
-
-          <div class="ledger-row" data-skill-cat="mobile">
+          <div class="ledger-row">
             <dt>Mobile</dt>
-            <dd class="skill-tags">
-              <button type="button" class="skill-chip" data-used-in="AquaGas" data-target="#project-aquagas">Flutter &amp; Dart</button>
-              <span class="skill-chip static">.NET MAUI</span>
-            </dd>
+            <dd>Flutter &amp; Dart, .NET MAUI</dd>
           </div>
-
-          <div class="ledger-row" data-skill-cat="web">
+          <div class="ledger-row">
             <dt>Web</dt>
-            <dd class="skill-tags">
-              <button type="button" class="skill-chip" data-used-in="TapFolio" data-target="#project-tapfolio">Next.js 15 (App Router)</button>
-              <button type="button" class="skill-chip" data-used-in="TapFolio" data-target="#project-tapfolio">React 19</button>
-              <button type="button" class="skill-chip" data-used-in="TapFolio" data-target="#project-tapfolio">Tailwind CSS</button>
-              <button type="button" class="skill-chip" data-used-in="TapFolio" data-target="#project-tapfolio">dnd-kit &amp; Zustand</button>
-              <span class="skill-chip static">Laravel (Basic)</span>
-              <span class="skill-chip static">HTML / CSS / JavaScript</span>
-            </dd>
+            <dd>Next.js 15 (App Router), React, Tailwind CSS, Laravel (basic), HTML, CSS, JavaScript</dd>
           </div>
-
-          <div class="ledger-row" data-skill-cat="data">
+          <div class="ledger-row">
             <dt>Databases</dt>
-            <dd class="skill-tags">
-              <button type="button" class="skill-chip" data-used-in="AquaGas &amp; TapFolio" data-target="#projects">PostgreSQL</button>
-              <button type="button" class="skill-chip" data-used-in="AquaGas &amp; TapFolio" data-target="#projects">Supabase (Auth, RLS, RPC)</button>
-              <span class="skill-chip static">Neon</span>
-              <button type="button" class="skill-chip" data-used-in="AquaGas &amp; TapFolio" data-target="#projects">Schema Design</button>
-            </dd>
+            <dd>PostgreSQL (Supabase, Neon), Schema Design, Row-Level Security (RLS)</dd>
           </div>
-
-          <div class="ledger-row" data-skill-cat="mobile">
+          <div class="ledger-row">
             <dt>IoT &amp; Networking</dt>
-            <dd class="skill-tags">
-              <button type="button" class="skill-chip" data-used-in="AquaGas" data-target="#project-aquagas">ESP32 / IoT Programming</button>
-              <button type="button" class="skill-chip" data-used-in="AquaGas" data-target="#project-aquagas">Real-Time Sensor Telemetry</button>
-              <span class="skill-chip static">Cisco Switching, Routing &amp; Wireless</span>
-            </dd>
+            <dd>IoT programming, sensor data monitoring, Cisco routing, switching &amp; wireless fundamentals</dd>
           </div>
-
-          <div class="ledger-row" data-skill-cat="web">
-            <dt>Tooling &amp; Testing</dt>
-            <dd class="skill-tags">
-              <button type="button" class="skill-chip" data-used-in="TapFolio" data-target="#project-tapfolio">Vitest</button>
-              <button type="button" class="skill-chip" data-used-in="AquaGas &amp; TapFolio" data-target="#projects">Git &amp; GitHub</button>
-              <span class="skill-chip static">Microsoft Word, Excel, PowerPoint</span>
-            </dd>
+          <div class="ledger-row">
+            <dt>Tools</dt>
+            <dd>Git, GitHub, Vitest, Microsoft Word, Excel, PowerPoint</dd>
           </div>
         </dl>
       </div>
@@ -754,13 +288,12 @@
           <span class="section-count">Timeline</span>
         </div>
 
-        <div class="ledger reveal">
+        <div class="ledger">
           <div class="ledger-row">
             <div class="ledger-date">2023 – Present</div>
             <div class="ledger-content">
               <h3 class="ledger-title">Bachelor of Science in Information Technology</h3>
               <p class="ledger-org">University of Cebu – Lapu-Lapu and Mandaue · Mandaue City, Cebu</p>
-              <p class="ledger-note">Capstone research lead builder on AquaGas (AI-IoT biogas monitoring mobile system).</p>
             </div>
           </div>
 
@@ -778,48 +311,35 @@
           <span class="section-count">04 Verified</span>
         </div>
 
-        <div class="ledger reveal">
+        <div class="ledger">
           <div class="ledger-row">
             <div class="ledger-date">Jul 2026</div>
-            <div class="ledger-content cert-row-flex">
-              <div>
-                <h3 class="ledger-title">TOPCIT (Test of Practical Competency in ICT Talents), Level 2</h3>
-                <p class="ledger-org">Practical software engineering, databases, and ICT systems assessment</p>
-              </div>
-              <span class="mono-tag">ICT Competency</span>
+            <div class="ledger-content">
+              <h3 class="ledger-title">TOPCIT (Test of Practical Competency in ICT Talents), Level 2</h3>
             </div>
           </div>
 
           <div class="ledger-row">
             <div class="ledger-date">Feb 2026</div>
-            <div class="ledger-content cert-row-flex">
-              <div>
-                <h3 class="ledger-title">CCNA: Switching, Routing, and Wireless Essentials</h3>
-                <p class="ledger-org">Cisco Networking Academy</p>
-              </div>
-              <span class="mono-tag">Networking</span>
+            <div class="ledger-content">
+              <h3 class="ledger-title">CCNA: Switching, Routing, and Wireless Essentials</h3>
+              <p class="ledger-org">Cisco Networking Academy</p>
             </div>
           </div>
 
           <div class="ledger-row">
             <div class="ledger-date">Apr 2023</div>
-            <div class="ledger-content cert-row-flex">
-              <div>
-                <h3 class="ledger-title">Networking Essentials &amp; Get Connected</h3>
-                <p class="ledger-org">Cisco Networking Academy</p>
-              </div>
-              <span class="mono-tag">Networking</span>
+            <div class="ledger-content">
+              <h3 class="ledger-title">Networking Essentials &amp; Get Connected</h3>
+              <p class="ledger-org">Cisco Networking Academy</p>
             </div>
           </div>
 
           <div class="ledger-row">
             <div class="ledger-date">Mar 2023</div>
-            <div class="ledger-content cert-row-flex">
-              <div>
-                <h3 class="ledger-title">Introduction to Cybersecurity</h3>
-                <p class="ledger-org">Cisco Networking Academy</p>
-              </div>
-              <span class="mono-tag">Security</span>
+            <div class="ledger-content">
+              <h3 class="ledger-title">Introduction to Cybersecurity</h3>
+              <p class="ledger-org">Cisco Networking Academy</p>
             </div>
           </div>
         </div>
@@ -834,99 +354,55 @@
           <span class="section-count">Internship Inquiries</span>
         </div>
 
-        <div class="contact-split reveal">
-          <div class="contact-left">
-            <p class="contact-note">
-              I'm currently seeking a <strong>web or mobile development internship</strong> where I can
-              contribute to real production codebases and learn from experienced engineers. Reach out
-              directly via email, LinkedIn, or the quick message composer.
-            </p>
+        <p class="contact-note">
+          I'm currently looking for a web or mobile development internship where I can contribute to real
+          codebases and learn from experienced engineers. Feel free to reach out directly.
+        </p>
 
-            <dl class="ledger contact-ledger">
-              <div class="ledger-row compact">
-                <dt>Email</dt>
-                <dd class="contact-dd">
-                  <a href="mailto:zildjianpino7@gmail.com">zildjianpino7@gmail.com</a>
-                  <button type="button" class="copy-btn" data-copy="zildjianpino7@gmail.com">Copy</button>
-                </dd>
-              </div>
-              <div class="ledger-row compact">
-                <dt>LinkedIn</dt>
-                <dd class="contact-dd">
-                  <a
-                    href="https://www.linkedin.com/in/zildjian-freud-pino-23a646361"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    linkedin.com/in/zildjian-freud-pino-23a646361 ↗
-                  </a>
-                </dd>
-              </div>
-              <div class="ledger-row compact">
-                <dt>GitHub</dt>
-                <dd class="contact-dd">
-                  <a
-                    href="https://github.com/ZildjianFreudPino"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    github.com/ZildjianFreudPino ↗
-                  </a>
-                </dd>
-              </div>
-              <div class="ledger-row compact">
-                <dt>Phone</dt>
-                <dd class="contact-dd">
-                  <a href="tel:+639946440156">+63 994 644 0156</a>
-                  <button type="button" class="copy-btn" data-copy="+63 994 644 0156">Copy</button>
-                </dd>
-              </div>
-              <div class="ledger-row compact">
-                <dt>Location</dt>
-                <dd>Lapu-Lapu City, Cebu, Philippines</dd>
-              </div>
-            </dl>
+        <dl class="ledger contact-ledger">
+          <div class="ledger-row">
+            <dt>Email</dt>
+            <dd class="contact-dd">
+              <a href="mailto:zildjianpino7@gmail.com">zildjianpino7@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="zildjianpino7@gmail.com">Copy</button>
+            </dd>
           </div>
-
-          <!-- Quick Message Composer (Static-safe mailto builder) -->
-          <form class="message-composer" id="messageForm">
-            <div class="composer-head">
-              <span class="mono-index">Quick Message</span>
-              <span class="composer-sub">Opens your email client pre-filled</span>
-            </div>
-
-            <div class="field">
-              <label for="msgTopic">Topic</label>
-              <select id="msgTopic" name="topic">
-                <option value="Internship Opportunity">Internship Opportunity</option>
-                <option value="Project Inquiry — AquaGas">Project Inquiry — AquaGas</option>
-                <option value="Project Inquiry — TapFolio">Project Inquiry — TapFolio</option>
-                <option value="General Hello">General Hello</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="msgName">Your Name / Company</label>
-              <input id="msgName" name="name" type="text" placeholder="e.g., Alex from Acme Tech" required />
-            </div>
-
-            <div class="field">
-              <label for="msgBody">Message</label>
-              <textarea
-                id="msgBody"
-                name="body"
-                rows="3"
-                placeholder="Tell me about the role, team, or project..."
-                required
-              ></textarea>
-            </div>
-
-            <div class="composer-actions">
-              <button type="submit" class="action-btn">Open Email Draft ↗</button>
-              <button type="button" class="action-btn ghost" id="copyDraftBtn">Copy Message</button>
-            </div>
-          </form>
-        </div>
+          <div class="ledger-row">
+            <dt>LinkedIn</dt>
+            <dd class="contact-dd">
+              <a
+                href="https://www.linkedin.com/in/zildjian-freud-pino-23a646361"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                linkedin.com/in/zildjian-freud-pino-23a646361 ↗
+              </a>
+            </dd>
+          </div>
+          <div class="ledger-row">
+            <dt>GitHub</dt>
+            <dd class="contact-dd">
+              <a
+                href="https://github.com/ZildjianFreudPino"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/ZildjianFreudPino ↗
+              </a>
+            </dd>
+          </div>
+          <div class="ledger-row">
+            <dt>Phone</dt>
+            <dd class="contact-dd">
+              <a href="tel:+639946440156">+63 994 644 0156</a>
+              <button type="button" class="copy-btn" data-copy="+63 994 644 0156">Copy</button>
+            </dd>
+          </div>
+          <div class="ledger-row">
+            <dt>Location</dt>
+            <dd>Lapu-Lapu City, Cebu, Philippines</dd>
+          </div>
+        </dl>
       </div>
     </section>
   </main>
@@ -934,61 +410,21 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>&copy; <span id="year">2026</span> Zildjian Freud A. Pino</span>
-      <div class="footer-right">
-        <button type="button" class="footer-cmd" id="footerCmdBtn">Press <kbd>Ctrl K</kbd> for quick jump</button>
-        <a href="#top" class="footer-top">Back to top ↑</a>
-      </div>
+      <a href="#top" class="footer-top">Back to top ↑</a>
     </div>
   </footer>
 
-  <!-- Full-Resolution Image Lightbox -->
-  <div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
-    <div class="lightbox-shell">
-      <div class="lightbox-topbar">
-        <div class="lightbox-meta">
-          <span class="mono-tag" id="lightboxProject">Project</span>
-          <span class="stage-counter" id="lightboxCounter">01 / 05</span>
-        </div>
-        <div class="lightbox-actions">
-          <button type="button" class="stage-nav-btn" id="lightboxPrev" aria-label="Previous screenshot">← Prev</button>
-          <button type="button" class="stage-nav-btn" id="lightboxNext" aria-label="Next screenshot">Next →</button>
-          <button type="button" class="stage-nav-btn" id="lightboxClose" aria-label="Close lightbox">Esc ✕</button>
-        </div>
+  <!-- Simple Image Preview Modal -->
+  <div class="modal-backdrop" id="previewModal" role="dialog" aria-modal="true" aria-labelledby="previewTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="previewTitle">Preview</h3>
+        <button type="button" class="modal-close" id="previewClose" aria-label="Close preview">
+          Close ✕
+        </button>
       </div>
-
-      <div class="lightbox-stage">
-        <img id="lightboxImg" src="" alt="" />
-      </div>
-
-      <div class="lightbox-footer">
-        <div>
-          <span class="caption-kicker" id="lightboxRole"></span>
-          <h3 class="lightbox-title" id="lightboxTitle"></h3>
-        </div>
-        <p class="lightbox-desc" id="lightboxDesc"></p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Command Palette (Ctrl+K / Cmd+K) -->
-  <div class="cmd-backdrop" id="cmdPalette" role="dialog" aria-modal="true" aria-label="Quick navigation and actions" hidden>
-    <div class="cmd-dialog">
-      <div class="cmd-input-row">
-        <span class="cmd-prefix" aria-hidden="true">›</span>
-        <input
-          type="text"
-          id="cmdInput"
-          placeholder="Jump to project, copy contact, switch theme…"
-          autocomplete="off"
-          spellcheck="false"
-        />
-        <kbd>ESC</kbd>
-      </div>
-      <div class="cmd-list" id="cmdList" role="listbox"></div>
-      <div class="cmd-footer">
-        <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
-        <span><kbd>↵</kbd> select</span>
-        <span><kbd>Esc</kbd> close</span>
+      <div class="modal-body">
+        <img id="previewImg" src="" alt="" />
       </div>
     </div>
   </div>
