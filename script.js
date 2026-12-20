@@ -6,11 +6,21 @@
   const isTouchDevice =
     window.matchMedia && window.matchMedia('(hover: none) and (pointer: coarse)').matches;
 
-  // 1. Dynamic year
+  // 1. Dynamic year & smooth scroll-to-top links
   const yearEl = document.getElementById('year');
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
   }
+
+  document.querySelectorAll('a[href="#top"]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+      if (window.location.hash) {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+    });
+  });
 
   // 2. Dark / Light theme toggle (with smooth text & icon swap)
   const themeToggle = document.getElementById('themeToggle');
