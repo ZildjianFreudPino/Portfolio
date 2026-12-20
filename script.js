@@ -190,15 +190,25 @@
   const modal = document.getElementById('previewModal');
   const modalTitle = document.getElementById('previewTitle');
   const modalImg = document.getElementById('previewImg');
+  const modalLiveLink = document.getElementById('previewLiveLink');
   const modalClose = document.getElementById('previewClose');
   let lastFocus = null;
 
-  function openPreview(src, title) {
+  function openPreview(src, title, url) {
     if (!modal || !modalImg || !modalTitle) return;
     lastFocus = document.activeElement;
     modalTitle.textContent = title || 'Preview';
     modalImg.src = src;
     modalImg.alt = title || 'Project dashboard preview';
+    if (modalLiveLink) {
+      if (url) {
+        modalLiveLink.href = url;
+        modalLiveLink.hidden = false;
+      } else {
+        modalLiveLink.removeAttribute('href');
+        modalLiveLink.hidden = true;
+      }
+    }
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -219,7 +229,8 @@
     btn.addEventListener('click', () => {
       openPreview(
         btn.getAttribute('data-preview-src'),
-        btn.getAttribute('data-preview-title')
+        btn.getAttribute('data-preview-title'),
+        btn.getAttribute('data-preview-url')
       );
     });
   });

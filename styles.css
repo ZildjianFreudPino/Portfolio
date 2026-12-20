@@ -668,8 +668,15 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
   margin-bottom: 0.5rem;
+}
+
+.project-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
 }
 
 .mono-index {
@@ -680,7 +687,7 @@ button {
 
 .mono-link {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.28rem;
   font-family: var(--font-mono);
   font-size: 0.74rem;
@@ -689,6 +696,18 @@ button {
   border: 1px solid var(--border-strong);
   border-radius: var(--radius);
   transition: background-color var(--ease), border-color var(--ease), transform 140ms ease;
+}
+
+.mono-link-live {
+  background: var(--bg-elevated);
+}
+
+.live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--status);
+  flex-shrink: 0;
 }
 
 .mono-link .arrow {
@@ -951,6 +970,16 @@ button {
   font-weight: 500;
   font-size: 1.15rem;
   margin: 0;
+}
+
+.modal-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.modal-actions [hidden] {
+  display: none;
 }
 
 .modal-close {

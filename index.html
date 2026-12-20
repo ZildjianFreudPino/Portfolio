@@ -139,7 +139,9 @@
           <!-- Project 01: AquaGas -->
           <article class="project-card reveal-up" data-tilt="3.5">
             <button type="button" class="preview-frame"
-              data-preview-src="assets/projects/aquagas-landing.jpg" data-preview-title="AquaGas — Landing Page"
+              data-preview-src="assets/projects/aquagas-landing.jpg"
+              data-preview-title="AquaGas — Landing Page"
+              data-preview-url="https://aquagas-web.vercel.app"
               aria-label="Enlarge AquaGas landing page preview">
               <img src="assets/projects/aquagas-landing.jpg"
                 alt="AquaGas landing page showcasing real-time methane purity, valve safety interlock, AI yield forecast, and digester health metrics"
@@ -150,10 +152,16 @@
             <div class="project-body">
               <div class="project-top">
                 <span class="mono-index">01 · Capstone Research</span>
-                <a href="https://github.com/ZildjianFreudPino/aquagas-ai-iot" target="_blank" rel="noopener noreferrer"
-                  class="mono-link">
-                  <span>GitHub</span><span class="arrow" aria-hidden="true">↗</span>
-                </a>
+                <div class="project-links">
+                  <a href="https://aquagas-web.vercel.app" target="_blank" rel="noopener noreferrer"
+                    class="mono-link mono-link-live">
+                    <span class="live-dot" aria-hidden="true"></span><span>Live</span><span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                  <a href="https://github.com/ZildjianFreudPino/aquagas-ai-iot" target="_blank" rel="noopener noreferrer"
+                    class="mono-link">
+                    <span>GitHub</span><span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
 
               <h3 class="project-name">AquaGas</h3>
@@ -177,7 +185,9 @@
           <article class="project-card reveal-up" style="--d: 80ms" data-tilt="3.5">
             <button type="button" class="preview-frame"
               data-preview-src="assets/projects/tapfolio-landing.jpg"
-              data-preview-title="TapFolio — Landing Page" aria-label="Enlarge TapFolio landing page preview">
+              data-preview-title="TapFolio — Landing Page"
+              data-preview-url="https://nfc-gamma-one.vercel.app/"
+              aria-label="Enlarge TapFolio landing page preview">
               <img src="assets/projects/tapfolio-landing.jpg"
                 alt="TapFolio landing page featuring 6 live portfolio style presets"
                 loading="lazy" />
@@ -187,10 +197,16 @@
             <div class="project-body">
               <div class="project-top">
                 <span class="mono-index">02 · Full-Stack Web</span>
-                <a href="https://github.com/ZildjianFreudPino/NFC" target="_blank" rel="noopener noreferrer"
-                  class="mono-link">
-                  <span>GitHub</span><span class="arrow" aria-hidden="true">↗</span>
-                </a>
+                <div class="project-links">
+                  <a href="https://nfc-gamma-one.vercel.app/" target="_blank" rel="noopener noreferrer"
+                    class="mono-link mono-link-live">
+                    <span class="live-dot" aria-hidden="true"></span><span>Live</span><span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                  <a href="https://github.com/ZildjianFreudPino/NFC" target="_blank" rel="noopener noreferrer"
+                    class="mono-link">
+                    <span>GitHub</span><span class="arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
 
               <h3 class="project-name">TapFolio</h3>
@@ -402,9 +418,14 @@
     <div class="modal-dialog">
       <div class="modal-header">
         <h3 class="modal-title" id="previewTitle">Preview</h3>
-        <button type="button" class="modal-close" id="previewClose" aria-label="Close preview">
-          Close ✕
-        </button>
+        <div class="modal-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="mono-link mono-link-live" id="previewLiveLink" hidden>
+            <span class="live-dot" aria-hidden="true"></span><span>Visit Live</span><span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <button type="button" class="modal-close" id="previewClose" aria-label="Close preview">
+            Close ✕
+          </button>
+        </div>
       </div>
       <div class="modal-body">
         <img id="previewImg" src="" alt="" />
